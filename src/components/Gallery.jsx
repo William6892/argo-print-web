@@ -14,6 +14,12 @@ const Gallery = () => {
     { id: 6, src: '/images/gallery/galeria4.jpg', title: 'Galería 4' },
     { id: 7, src: '/images/gallery/galeria5.jpg', title: 'Galería 5' },
     { id: 8, src: '/images/gallery/diseno3d.jpg', title: 'Diseño 3D' },
+    // Nuevas imágenes
+    { id: 9, src: '/images/gallery/medallas.jpeg', title: 'Medallas' },
+    { id: 10, src: '/images/gallery/perrito2.jpeg', title: 'Perrito 2' },
+    { id: 11, src: '/images/gallery/camara.jpeg', title: 'Cámara' },
+    { id: 12, src: '/images/gallery/templo.jpeg', title: 'Templo' },
+    { id: 13, src: '/images/gallery/perrito.jpeg', title: 'Perrito' },
   ];
 
   return (
